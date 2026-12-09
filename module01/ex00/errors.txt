@@ -1,0 +1,22 @@
+tool used: GhatGPT
+the main promt: for the following question that i asked ai before there is 3 mistakes apparently 
+so i will give you the ai answer and the original information , make me a table that includes them
+ and tell me this 3 things in short answers 
+ - What the AI says:
+- What the portal says (section §_):
+- How I found out:
+
+
+
+Mistake 1: Young Traveller Grant
+- What the AI says: Available to all private-sector employees under 35.
+- What the portal says (section §2): Only available to people under 30 who are in an apprenticeship or vocational training.
+- How I found out: I checked section 2 and compared the eligibility conditions.
+Mistake 2: Large Family Bonus
+- What the AI says: Available to families with two dependent children.
+- What the portal says (section §3): Families must have at least 3 dependent children, and the youngest must be under 2 years old.
+- How I found out: I checked section 3 and compared the required number of children.
+Mistake 3: Family Mobility Tax Credit
+- What the AI says: Gives 25% of moving costs, up to €2,000.
+- What the portal says (section §4): No Family Mobility tax credit exists. The portal lists the Towel Grant instead.
+- How I found out: I checked the complete list of official benefits and found no such tax credit.

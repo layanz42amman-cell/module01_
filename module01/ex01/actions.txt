@@ -1,0 +1,14 @@
++----+--------------------------------------------------------------+----------------------+------------------------------+
+| No | ACTION                                                       | OWNER                | DEADLINE                     |
++----+--------------------------------------------------------------+----------------------+------------------------------+
+| 01 | Prepare AUBE status update for management.                   | You                  | Dec 11, before 9:00 AM       |
+| 02 | Call Helena to reassure her and discuss quantities.          | You                  | Within the next few days     |
+| 03 | Confirm final order quantity with the client.                | You + Marek          | Dec 13                       |
+| 04 | Confirm exact globe quantity to secure carrier booking.     | You + Thomas         | Dec 13                       |
+| 05 | Send 3 matt brass renders to the client.                      | Sofia                | Dec 14                       |
+| 06 | Update packaging with new logo and obtain client approval.   | Sofia + You          | Before Dec 19                |
+| 07 | Complete 3 matt brass prototypes.                             | Thomas               | Dec 18                       |
+| 08 | Monitor delivery of 1,500 glass globes.                       | Thomas + Aiko        | Dec 30                       |
+| 09 | Coordinate assembly and transport for launch.                | Thomas + Aiko        | Before Jan 20                |
+| 10 | Arrange separate delivery of 300 extra lamps, if approved.   | Thomas + Aiko        | Around Jan 27                |
++----+--------------------------------------------------------------+----------------------+------------------------------+
